@@ -2,6 +2,13 @@
 
 캡스톤 작업 폴더의 2026-12-10 암호화 백업입니다. 이 안내는 **파일을 새 폴더에 복원하는 방법**입니다.
 
+## 에이전트에게 작업 인계
+
+- [Windows용 인계 문서](AGENT-RESUME-WINDOWS.md)
+- [macOS용 인계 문서](AGENT-RESUME-MACOS.md)
+
+문서 전체와 이번에 진행할 일을 새 에이전트에게 전달하면 됩니다.
+
 ## 1. 받기 전에 확인
 
 - [백업 릴리스](https://github.com/ljwoo8942/capstone-backup-20261210/releases/tag/snapshot-2026-12-10)의 **Assets → Show all 19 assets**에서 `capstone-20261210.tar.zst.age.part-aaa`부터 `…part-aap`까지 **16개 전부**와 `SHA256SUMS.txt`를 받으세요. GitHub가 자동 생성한 **Source code (zip/tar.gz)**는 전체 폴더 백업이 아닙니다.
